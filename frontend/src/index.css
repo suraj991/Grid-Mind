@@ -1,0 +1,34 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #1a1a1a;
+  color: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+}
+
+/* Fix Leaflet popup styles for dark theme */
+.leaflet-popup-content-wrapper {
+  background: #2a2a2a !important;
+  color: #e0e0e0 !important;
+  border-radius: 8px !important;
+}
+
+.leaflet-popup-tip {
+  background: #2a2a2a !important;
+}
+
+.leaflet-popup-close-button {
+  color: #888 !important;
+}
